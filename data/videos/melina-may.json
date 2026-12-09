@@ -135,9 +135,10 @@
    ],
    "date": "2026-09-19",
    "refreshed_at": "2026-10-27",
-   "indexed": true,
-   "coverage": "Gesendet und indexiert",
-   "checked_at": "2026-11-25T17:38:13+00:00"
+   "indexed": false,
+   "coverage": "Gecrawlt – zurzeit nicht indexiert",
+   "checked_at": "2026-12-09T21:43:38+00:00",
+   "dropped_at": "2026-12-09"
   },
   {
    "id": "28366872",
@@ -180,7 +181,7 @@
    "refreshed_at": "2026-10-27",
    "indexed": true,
    "coverage": "Gesendet und indexiert",
-   "checked_at": "2026-11-25T17:38:13+00:00"
+   "checked_at": "2026-12-09T21:43:38+00:00"
   },
   {
    "id": "28355069",
@@ -364,7 +365,7 @@
    "refreshed_at": "2026-10-27",
    "indexed": true,
    "coverage": "Gesendet und indexiert",
-   "checked_at": "2026-11-25T17:38:13+00:00"
+   "checked_at": "2026-12-09T21:43:38+00:00"
   },
   {
    "id": "28232225",
@@ -381,7 +382,7 @@
    "refreshed_at": "2026-10-27",
    "indexed": true,
    "coverage": "Gesendet und indexiert",
-   "checked_at": "2026-11-25T17:38:13+00:00"
+   "checked_at": "2026-12-09T21:43:38+00:00"
   },
   {
    "id": "28232213",
@@ -485,7 +486,7 @@
    "refreshed_at": "2026-10-27",
    "indexed": true,
    "coverage": "Gesendet und indexiert",
-   "checked_at": "2026-11-25T17:38:13+00:00"
+   "checked_at": "2026-12-09T21:43:38+00:00"
   },
   {
    "id": "28231558",
@@ -647,7 +648,7 @@
    "refreshed_at": "2026-10-27",
    "indexed": true,
    "coverage": "Gesendet und indexiert",
-   "checked_at": "2026-11-25T17:38:13+00:00"
+   "checked_at": "2026-12-09T21:43:38+00:00"
   },
   {
    "id": "28186034",
@@ -700,7 +701,7 @@
    "date": "2026-04-19",
    "indexed": true,
    "coverage": "Gesendet und indexiert",
-   "checked_at": "2026-11-25T17:38:13+00:00",
+   "checked_at": "2026-12-09T21:43:38+00:00",
    "refreshed_at": "2026-10-28"
   },
   {
@@ -719,7 +720,7 @@
    "date": "2026-04-26",
    "indexed": true,
    "coverage": "Gesendet und indexiert",
-   "checked_at": "2026-11-25T17:38:13+00:00",
+   "checked_at": "2026-12-09T21:43:38+00:00",
    "refreshed_at": "2026-10-28"
   },
   {
@@ -749,7 +750,7 @@
    "date": "2026-05-24",
    "indexed": true,
    "coverage": "Gesendet und indexiert",
-   "checked_at": "2026-11-25T17:38:13+00:00",
+   "checked_at": "2026-12-09T21:43:38+00:00",
    "refreshed_at": "2026-10-28"
   },
   {
@@ -820,7 +821,7 @@
    "date": "2026-03-29",
    "indexed": true,
    "coverage": "Gesendet und indexiert",
-   "checked_at": "2026-11-25T17:38:13+00:00",
+   "checked_at": "2026-12-09T21:43:38+00:00",
    "refreshed_at": "2026-10-28"
   },
   {

@@ -37,7 +37,7 @@
    "refreshed_at": "2026-10-26",
    "indexed": true,
    "coverage": "Gesendet und indexiert",
-   "checked_at": "2026-11-25T17:38:13+00:00"
+   "checked_at": "2026-12-09T21:43:38+00:00"
   },
   {
    "id": "28397063",
@@ -72,7 +72,7 @@
    "refreshed_at": "2026-10-27",
    "indexed": true,
    "coverage": "Gesendet und indexiert",
-   "checked_at": "2026-11-25T17:38:13+00:00"
+   "checked_at": "2026-12-09T21:43:38+00:00"
   },
   {
    "id": "28387938",
@@ -103,7 +103,7 @@
    "refreshed_at": "2026-10-27",
    "indexed": true,
    "coverage": "Gesendet und indexiert",
-   "checked_at": "2026-11-25T17:38:13+00:00"
+   "checked_at": "2026-12-09T21:43:38+00:00"
   },
   {
    "id": "28330091",
@@ -142,7 +142,7 @@
    "refreshed_at": "2026-10-27",
    "indexed": true,
    "coverage": "Gesendet und indexiert",
-   "checked_at": "2026-11-25T17:38:13+00:00"
+   "checked_at": "2026-12-09T21:43:38+00:00"
   },
   {
    "id": "28330059",
@@ -157,9 +157,10 @@
    "tags": [],
    "date": "2026-10-16",
    "refreshed_at": "2026-10-27",
-   "indexed": true,
-   "coverage": "Gesendet und indexiert",
-   "checked_at": "2026-11-25T17:38:13+00:00"
+   "indexed": false,
+   "coverage": "Gecrawlt – zurzeit nicht indexiert",
+   "checked_at": "2026-12-09T21:43:38+00:00",
+   "dropped_at": "2026-12-09"
   },
   {
    "id": "28330057",
@@ -183,7 +184,7 @@
    "refreshed_at": "2026-10-27",
    "indexed": true,
    "coverage": "Gesendet und indexiert",
-   "checked_at": "2026-11-25T17:38:13+00:00"
+   "checked_at": "2026-12-09T21:43:38+00:00"
   },
   {
    "id": "28330044",
@@ -210,7 +211,7 @@
    "refreshed_at": "2026-10-27",
    "indexed": true,
    "coverage": "Gesendet und indexiert",
-   "checked_at": "2026-11-25T17:38:13+00:00"
+   "checked_at": "2026-12-09T21:43:38+00:00"
   },
   {
    "id": "28330028",
@@ -265,7 +266,7 @@
    "refreshed_at": "2026-10-27",
    "indexed": true,
    "coverage": "Gesendet und indexiert",
-   "checked_at": "2026-11-25T17:38:13+00:00"
+   "checked_at": "2026-12-09T21:43:38+00:00"
   },
   {
    "id": "28270587",
@@ -280,9 +281,10 @@
    "tags": [],
    "date": "2026-09-13",
    "refreshed_at": "2026-10-27",
-   "indexed": true,
-   "coverage": "Gesendet und indexiert",
-   "checked_at": "2026-11-25T17:38:13+00:00"
+   "indexed": false,
+   "coverage": "Gecrawlt – zurzeit nicht indexiert",
+   "checked_at": "2026-12-09T21:43:38+00:00",
+   "dropped_at": "2026-12-09"
   },
   {
    "id": "28270566",
@@ -324,9 +326,10 @@
    "tags": [],
    "date": "2026-07-19",
    "refreshed_at": "2026-10-27",
-   "indexed": true,
-   "coverage": "Gesendet und indexiert",
-   "checked_at": "2026-11-25T17:38:13+00:00"
+   "indexed": false,
+   "coverage": "Gecrawlt – zurzeit nicht indexiert",
+   "checked_at": "2026-12-09T21:43:38+00:00",
+   "dropped_at": "2026-12-09"
   },
   {
    "id": "28259328",
@@ -384,7 +387,7 @@
    "refreshed_at": "2026-10-27",
    "indexed": true,
    "coverage": "Gesendet und indexiert",
-   "checked_at": "2026-11-25T17:38:13+00:00"
+   "checked_at": "2026-12-09T21:43:38+00:00"
   },
   {
    "id": "28238682",
@@ -517,7 +520,7 @@
    "date": "2026-06-07",
    "indexed": true,
    "coverage": "Gesendet und indexiert",
-   "checked_at": "2026-11-25T17:38:13+00:00",
+   "checked_at": "2026-12-09T21:43:38+00:00",
    "refreshed_at": "2026-10-28"
   },
   {
@@ -542,7 +545,7 @@
    "date": "2026-06-21",
    "indexed": true,
    "coverage": "Gesendet und indexiert",
-   "checked_at": "2026-11-25T17:38:13+00:00",
+   "checked_at": "2026-12-09T21:43:38+00:00",
    "refreshed_at": "2026-10-28"
   },
   {
