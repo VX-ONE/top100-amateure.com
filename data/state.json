@@ -6,11 +6,12 @@
     "preise": "0/7 indexiert",
     "profile": "8/78 indexiert",
     "sicherheit": "0/4 indexiert",
+    "vergleich": "0/4 indexiert",
     "webcam-models": "0/10 indexiert"
   },
   "ramp_updated": "2026-11-02",
   "throttle": {
     "active": true,
-    "updated": "2026-12-16"
+    "updated": "2026-12-17"
   }
 }
