@@ -1,6 +1,7 @@
 {
   "daily_pages": 10,
   "paused_topics": {
+    "grundlagen": "1/7 indexiert",
     "livecams": "1/9 indexiert",
     "nischen": "0/5 indexiert",
     "preise": "0/7 indexiert",
@@ -12,6 +13,6 @@
   "ramp_updated": "2026-11-02",
   "throttle": {
     "active": true,
-    "updated": "2026-12-19"
+    "updated": "2026-12-20"
   }
 }
