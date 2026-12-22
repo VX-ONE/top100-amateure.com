@@ -13,9 +13,10 @@
    "tags": [],
    "date": "2026-07-02",
    "refreshed_at": "2026-10-26",
-   "indexed": true,
-   "coverage": "Gesendet und indexiert",
-   "checked_at": "2026-12-08T19:05:23+00:00"
+   "indexed": false,
+   "coverage": "Gecrawlt – zurzeit nicht indexiert",
+   "checked_at": "2026-12-22T14:38:08+00:00",
+   "dropped_at": "2026-12-22"
   },
   {
    "id": "28260104",
@@ -127,7 +128,7 @@
    "refreshed_at": "2026-10-26",
    "indexed": true,
    "coverage": "Gesendet und indexiert",
-   "checked_at": "2026-12-08T19:05:23+00:00"
+   "checked_at": "2026-12-22T14:38:08+00:00"
   },
   {
    "id": "28196735",
@@ -174,9 +175,10 @@
    ],
    "date": "2026-07-12",
    "refreshed_at": "2026-10-27",
-   "indexed": true,
-   "coverage": "Gesendet und indexiert",
-   "checked_at": "2026-12-08T19:05:23+00:00"
+   "indexed": false,
+   "coverage": "Gecrawlt – zurzeit nicht indexiert",
+   "checked_at": "2026-12-22T14:38:08+00:00",
+   "dropped_at": "2026-12-22"
   },
   {
    "id": "4340772",
@@ -215,7 +217,7 @@
    "date": "2026-06-30",
    "indexed": true,
    "coverage": "Gesendet und indexiert",
-   "checked_at": "2026-12-08T19:05:23+00:00",
+   "checked_at": "2026-12-22T14:38:08+00:00",
    "refreshed_at": "2026-10-27"
   },
   {
@@ -258,7 +260,7 @@
    "date": "2026-06-18",
    "indexed": true,
    "coverage": "Gesendet und indexiert",
-   "checked_at": "2026-12-08T19:05:23+00:00",
+   "checked_at": "2026-12-22T14:38:08+00:00",
    "refreshed_at": "2026-10-27"
   },
   {
@@ -298,10 +300,11 @@
     "Anal"
    ],
    "date": "2026-06-17",
-   "indexed": true,
-   "coverage": "Gesendet und indexiert",
-   "checked_at": "2026-12-08T19:05:23+00:00",
-   "refreshed_at": "2026-10-27"
+   "indexed": false,
+   "coverage": "Gecrawlt – zurzeit nicht indexiert",
+   "checked_at": "2026-12-22T14:38:08+00:00",
+   "refreshed_at": "2026-10-27",
+   "dropped_at": "2026-12-22"
   },
   {
    "id": "4339723",
@@ -342,7 +345,7 @@
    "date": "2026-06-16",
    "indexed": true,
    "coverage": "Gesendet und indexiert",
-   "checked_at": "2026-12-08T19:05:23+00:00",
+   "checked_at": "2026-12-22T14:38:08+00:00",
    "refreshed_at": "2026-10-27"
   },
   {
@@ -385,7 +388,7 @@
    "date": "2026-06-11",
    "indexed": true,
    "coverage": "Gesendet und indexiert",
-   "checked_at": "2026-12-08T19:05:23+00:00",
+   "checked_at": "2026-12-22T14:38:08+00:00",
    "refreshed_at": "2026-10-27"
   },
   {
@@ -537,7 +540,7 @@
    "date": "2026-06-20",
    "indexed": true,
    "coverage": "Gesendet und indexiert",
-   "checked_at": "2026-12-08T19:05:23+00:00",
+   "checked_at": "2026-12-22T14:38:08+00:00",
    "refreshed_at": "2026-10-27"
   },
   {
@@ -580,7 +583,7 @@
    "date": "2026-06-14",
    "indexed": true,
    "coverage": "Gesendet und indexiert",
-   "checked_at": "2026-12-08T19:05:23+00:00",
+   "checked_at": "2026-12-22T14:38:08+00:00",
    "refreshed_at": "2026-10-28"
   },
   {
@@ -1113,10 +1116,11 @@
     "Domina"
    ],
    "date": "2026-10-21",
-   "indexed": true,
-   "coverage": "Gesendet und indexiert",
-   "checked_at": "2026-12-08T19:05:23+00:00",
-   "refreshed_at": "2026-10-29"
+   "indexed": false,
+   "coverage": "Gecrawlt – zurzeit nicht indexiert",
+   "checked_at": "2026-12-22T14:38:08+00:00",
+   "refreshed_at": "2026-10-29",
+   "dropped_at": "2026-12-22"
   },
   {
    "id": "2871250",
@@ -1192,10 +1196,11 @@
     "Lesben"
    ],
    "date": "2026-06-24",
-   "indexed": true,
-   "coverage": "Gesendet und indexiert",
-   "checked_at": "2026-12-08T19:05:23+00:00",
-   "refreshed_at": "2026-10-29"
+   "indexed": false,
+   "coverage": "Gecrawlt – zurzeit nicht indexiert",
+   "checked_at": "2026-12-22T14:38:08+00:00",
+   "refreshed_at": "2026-10-29",
+   "dropped_at": "2026-12-22"
   },
   {
    "id": "4336912",
