@@ -179,9 +179,10 @@
    ],
    "date": "2026-09-12",
    "refreshed_at": "2026-10-27",
-   "indexed": true,
-   "coverage": "Gesendet und indexiert",
-   "checked_at": "2026-12-09T21:43:38+00:00"
+   "indexed": false,
+   "coverage": "Gecrawlt – zurzeit nicht indexiert",
+   "checked_at": "2026-12-24T14:22:45+00:00",
+   "dropped_at": "2026-12-24"
   },
   {
    "id": "28355069",
@@ -363,9 +364,10 @@
    ],
    "date": "2026-07-18",
    "refreshed_at": "2026-10-27",
-   "indexed": true,
-   "coverage": "Gesendet und indexiert",
-   "checked_at": "2026-12-09T21:43:38+00:00"
+   "indexed": false,
+   "coverage": "Gecrawlt – zurzeit nicht indexiert",
+   "checked_at": "2026-12-24T14:22:45+00:00",
+   "dropped_at": "2026-12-24"
   },
   {
    "id": "28232225",
@@ -380,9 +382,10 @@
    "tags": [],
    "date": "2026-07-04",
    "refreshed_at": "2026-10-27",
-   "indexed": true,
-   "coverage": "Gesendet und indexiert",
-   "checked_at": "2026-12-09T21:43:38+00:00"
+   "indexed": false,
+   "coverage": "Gecrawlt – zurzeit nicht indexiert",
+   "checked_at": "2026-12-24T14:22:45+00:00",
+   "dropped_at": "2026-12-24"
   },
   {
    "id": "28232213",
@@ -486,7 +489,7 @@
    "refreshed_at": "2026-10-27",
    "indexed": true,
    "coverage": "Gesendet und indexiert",
-   "checked_at": "2026-12-09T21:43:38+00:00"
+   "checked_at": "2026-12-24T14:22:45+00:00"
   },
   {
    "id": "28231558",
@@ -646,9 +649,10 @@
    ],
    "date": "2026-05-09",
    "refreshed_at": "2026-10-27",
-   "indexed": true,
-   "coverage": "Gesendet und indexiert",
-   "checked_at": "2026-12-09T21:43:38+00:00"
+   "indexed": false,
+   "coverage": "Gecrawlt – zurzeit nicht indexiert",
+   "checked_at": "2026-12-24T14:22:45+00:00",
+   "dropped_at": "2026-12-24"
   },
   {
    "id": "28186034",
@@ -699,10 +703,11 @@
     "Anal"
    ],
    "date": "2026-04-19",
-   "indexed": true,
-   "coverage": "Gesendet und indexiert",
-   "checked_at": "2026-12-09T21:43:38+00:00",
-   "refreshed_at": "2026-10-28"
+   "indexed": false,
+   "coverage": "Gecrawlt – zurzeit nicht indexiert",
+   "checked_at": "2026-12-24T14:22:45+00:00",
+   "refreshed_at": "2026-10-28",
+   "dropped_at": "2026-12-24"
   },
   {
    "id": "28162317",
@@ -720,7 +725,7 @@
    "date": "2026-04-26",
    "indexed": true,
    "coverage": "Gesendet und indexiert",
-   "checked_at": "2026-12-09T21:43:38+00:00",
+   "checked_at": "2026-12-24T14:22:45+00:00",
    "refreshed_at": "2026-10-28"
   },
   {
@@ -748,10 +753,11 @@
     "Wichsanleitung / JOI"
    ],
    "date": "2026-05-24",
-   "indexed": true,
-   "coverage": "Gesendet und indexiert",
-   "checked_at": "2026-12-09T21:43:38+00:00",
-   "refreshed_at": "2026-10-28"
+   "indexed": false,
+   "coverage": "Gecrawlt – zurzeit nicht indexiert",
+   "checked_at": "2026-12-24T14:22:45+00:00",
+   "refreshed_at": "2026-10-28",
+   "dropped_at": "2026-12-24"
   },
   {
    "id": "28143963",
@@ -821,7 +827,7 @@
    "date": "2026-03-29",
    "indexed": true,
    "coverage": "Gesendet und indexiert",
-   "checked_at": "2026-12-09T21:43:38+00:00",
+   "checked_at": "2026-12-24T14:22:45+00:00",
    "refreshed_at": "2026-10-28"
   },
   {

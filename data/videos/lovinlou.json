@@ -115,7 +115,7 @@
    "refreshed_at": "2026-10-26",
    "indexed": true,
    "coverage": "Gesendet und indexiert",
-   "checked_at": "2026-12-09T21:43:38+00:00"
+   "checked_at": "2026-12-24T14:22:45+00:00"
   },
   {
    "id": "28337089",
@@ -235,7 +235,7 @@
    "refreshed_at": "2026-10-27",
    "indexed": true,
    "coverage": "Gesendet und indexiert",
-   "checked_at": "2026-12-09T21:43:38+00:00"
+   "checked_at": "2026-12-24T14:22:45+00:00"
   },
   {
    "id": "28115475",
@@ -271,7 +271,7 @@
    "refreshed_at": "2026-10-27",
    "indexed": true,
    "coverage": "Gesendet und indexiert",
-   "checked_at": "2026-12-09T21:43:38+00:00"
+   "checked_at": "2026-12-24T14:22:45+00:00"
   },
   {
    "id": "28100074",
@@ -443,7 +443,7 @@
    "refreshed_at": "2026-10-27",
    "indexed": true,
    "coverage": "Gesendet und indexiert",
-   "checked_at": "2026-12-09T21:43:38+00:00"
+   "checked_at": "2026-12-24T14:22:45+00:00"
   },
   {
    "id": "28044969",
@@ -483,9 +483,10 @@
    ],
    "date": "2026-02-20",
    "refreshed_at": "2026-10-27",
-   "indexed": true,
-   "coverage": "Gesendet und indexiert",
-   "checked_at": "2026-12-09T21:43:38+00:00"
+   "indexed": false,
+   "coverage": "Gecrawlt – zurzeit nicht indexiert",
+   "checked_at": "2026-12-24T14:22:45+00:00",
+   "dropped_at": "2026-12-24"
   },
   {
    "id": "28044959",
@@ -558,10 +559,11 @@
     "Squirt"
    ],
    "date": "2025-12-15",
-   "indexed": true,
-   "coverage": "Gesendet und indexiert",
-   "checked_at": "2026-12-09T21:43:38+00:00",
-   "refreshed_at": "2026-10-27"
+   "indexed": false,
+   "coverage": "Gecrawlt – zurzeit nicht indexiert",
+   "checked_at": "2026-12-24T14:22:45+00:00",
+   "refreshed_at": "2026-10-27",
+   "dropped_at": "2026-12-24"
   },
   {
    "id": "28032428",
@@ -603,7 +605,7 @@
    "date": "2025-12-12",
    "indexed": true,
    "coverage": "Gesendet und indexiert",
-   "checked_at": "2026-12-09T21:43:38+00:00",
+   "checked_at": "2026-12-24T14:22:45+00:00",
    "refreshed_at": "2026-10-27"
   },
   {
@@ -645,9 +647,10 @@
    ],
    "date": "2025-12-09",
    "refreshed_at": "2026-10-27",
-   "indexed": true,
-   "coverage": "Gesendet und indexiert",
-   "checked_at": "2026-12-09T21:43:38+00:00"
+   "indexed": false,
+   "coverage": "Gecrawlt – zurzeit nicht indexiert",
+   "checked_at": "2026-12-24T14:22:45+00:00",
+   "dropped_at": "2026-12-24"
   },
   {
    "id": "28025944",
@@ -685,7 +688,7 @@
    "date": "2025-12-06",
    "indexed": true,
    "coverage": "Gesendet und indexiert",
-   "checked_at": "2026-12-09T21:43:38+00:00",
+   "checked_at": "2026-12-24T14:22:45+00:00",
    "refreshed_at": "2026-10-27"
   },
   {
@@ -726,10 +729,11 @@
     "Vagina"
    ],
    "date": "2025-12-01",
-   "indexed": true,
-   "coverage": "Gesendet und indexiert",
-   "checked_at": "2026-12-09T21:43:38+00:00",
-   "refreshed_at": "2026-10-27"
+   "indexed": false,
+   "coverage": "Gecrawlt – zurzeit nicht indexiert",
+   "checked_at": "2026-12-24T14:22:45+00:00",
+   "refreshed_at": "2026-10-27",
+   "dropped_at": "2026-12-24"
   },
   {
    "id": "28011002",
@@ -767,7 +771,7 @@
    "date": "2025-11-28",
    "indexed": true,
    "coverage": "Gesendet und indexiert",
-   "checked_at": "2026-12-09T21:43:38+00:00",
+   "checked_at": "2026-12-24T14:22:45+00:00",
    "refreshed_at": "2026-10-27"
   },
   {
@@ -810,7 +814,7 @@
    "date": "2025-11-24",
    "indexed": true,
    "coverage": "Gesendet und indexiert",
-   "checked_at": "2026-12-09T21:43:38+00:00",
+   "checked_at": "2026-12-24T14:22:45+00:00",
    "refreshed_at": "2026-10-27"
   },
   {
@@ -906,7 +910,7 @@
    "date": "2025-03-16",
    "indexed": true,
    "coverage": "Gesendet und indexiert",
-   "checked_at": "2026-12-09T21:43:38+00:00",
+   "checked_at": "2026-12-24T14:22:45+00:00",
    "refreshed_at": "2026-10-28"
   },
   {
