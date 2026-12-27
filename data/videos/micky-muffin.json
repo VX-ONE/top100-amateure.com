@@ -15,7 +15,7 @@
    "refreshed_at": "2026-10-26",
    "indexed": false,
    "coverage": "Gecrawlt – zurzeit nicht indexiert",
-   "checked_at": "2026-12-25T14:18:30+00:00",
+   "checked_at": "2026-12-27T13:59:02+00:00",
    "dropped_at": "2026-11-25"
   },
   {
@@ -93,7 +93,7 @@
    "refreshed_at": "2026-10-26",
    "indexed": false,
    "coverage": "Gecrawlt – zurzeit nicht indexiert",
-   "checked_at": "2026-12-25T14:18:30+00:00",
+   "checked_at": "2026-12-27T13:59:02+00:00",
    "dropped_at": "2026-11-25"
   },
   {
@@ -153,7 +153,7 @@
    "refreshed_at": "2026-10-27",
    "indexed": false,
    "coverage": "Gecrawlt – zurzeit nicht indexiert",
-   "checked_at": "2026-12-25T14:18:30+00:00",
+   "checked_at": "2026-12-27T13:59:02+00:00",
    "dropped_at": "2026-11-25"
   },
   {
@@ -223,7 +223,7 @@
    "refreshed_at": "2026-10-27",
    "indexed": false,
    "coverage": "Gecrawlt – zurzeit nicht indexiert",
-   "checked_at": "2026-12-25T14:18:30+00:00",
+   "checked_at": "2026-12-27T13:59:02+00:00",
    "dropped_at": "2026-12-09"
   },
   {
@@ -258,7 +258,7 @@
    "refreshed_at": "2026-10-27",
    "indexed": false,
    "coverage": "Gecrawlt – zurzeit nicht indexiert",
-   "checked_at": "2026-12-25T14:18:30+00:00",
+   "checked_at": "2026-12-27T13:59:02+00:00",
    "dropped_at": "2026-11-25"
   },
   {
@@ -293,7 +293,7 @@
    "refreshed_at": "2026-10-27",
    "indexed": false,
    "coverage": "Gecrawlt – zurzeit nicht indexiert",
-   "checked_at": "2026-12-25T14:18:30+00:00",
+   "checked_at": "2026-12-27T13:59:02+00:00",
    "dropped_at": "2026-11-25"
   },
   {
@@ -327,7 +327,7 @@
    "refreshed_at": "2026-10-27",
    "indexed": false,
    "coverage": "Gecrawlt – zurzeit nicht indexiert",
-   "checked_at": "2026-12-25T14:18:30+00:00",
+   "checked_at": "2026-12-27T13:59:02+00:00",
    "dropped_at": "2026-11-25"
   },
   {
@@ -405,7 +405,7 @@
    "refreshed_at": "2026-10-27",
    "indexed": false,
    "coverage": "Gecrawlt – zurzeit nicht indexiert",
-   "checked_at": "2026-12-25T14:18:30+00:00",
+   "checked_at": "2026-12-27T13:59:02+00:00",
    "dropped_at": "2026-11-10"
   },
   {
@@ -613,7 +613,7 @@
    "refreshed_at": "2026-10-27",
    "indexed": false,
    "coverage": "Gecrawlt – zurzeit nicht indexiert",
-   "checked_at": "2026-12-25T14:18:30+00:00",
+   "checked_at": "2026-12-27T13:59:02+00:00",
    "dropped_at": "2026-11-25"
   },
   {
@@ -692,7 +692,7 @@
    "date": "2026-08-28",
    "indexed": false,
    "coverage": "Gecrawlt – zurzeit nicht indexiert",
-   "checked_at": "2026-12-25T14:18:30+00:00",
+   "checked_at": "2026-12-27T13:59:02+00:00",
    "refreshed_at": "2026-10-28",
    "dropped_at": "2026-12-09"
   },
@@ -774,7 +774,7 @@
    "date": "2026-06-19",
    "indexed": false,
    "coverage": "Gecrawlt – zurzeit nicht indexiert",
-   "checked_at": "2026-12-25T14:18:30+00:00",
+   "checked_at": "2026-12-27T13:59:02+00:00",
    "refreshed_at": "2026-10-28",
    "dropped_at": "2026-11-10"
   },
@@ -812,7 +812,7 @@
    "date": "2026-06-12",
    "indexed": false,
    "coverage": "Gecrawlt – zurzeit nicht indexiert",
-   "checked_at": "2026-12-25T14:18:30+00:00",
+   "checked_at": "2026-12-27T13:59:02+00:00",
    "refreshed_at": "2026-10-28",
    "dropped_at": "2026-11-10"
   },
@@ -889,7 +889,7 @@
    "date": "2026-05-22",
    "indexed": false,
    "coverage": "Gecrawlt – zurzeit nicht indexiert",
-   "checked_at": "2026-12-25T14:18:30+00:00",
+   "checked_at": "2026-12-27T13:59:02+00:00",
    "refreshed_at": "2026-10-28",
    "dropped_at": "2026-12-25"
   },
@@ -969,7 +969,7 @@
    "date": "2026-04-24",
    "indexed": false,
    "coverage": "Gecrawlt – zurzeit nicht indexiert",
-   "checked_at": "2026-12-25T14:18:30+00:00",
+   "checked_at": "2026-12-27T13:59:02+00:00",
    "refreshed_at": "2026-10-28",
    "dropped_at": "2026-11-25"
   },
@@ -1203,7 +1203,7 @@
    "refreshed_at": "2026-10-27",
    "indexed": false,
    "coverage": "URL ist Google nicht bekannt",
-   "checked_at": "2026-12-25T14:18:30+00:00"
+   "checked_at": "2026-12-27T13:59:02+00:00"
   },
   {
    "id": "28150348",
@@ -1242,7 +1242,7 @@
    "refreshed_at": "2026-10-27",
    "indexed": false,
    "coverage": "URL ist Google nicht bekannt",
-   "checked_at": "2026-12-25T14:18:30+00:00"
+   "checked_at": "2026-12-27T13:59:02+00:00"
   },
   {
    "id": "28077491",
@@ -1311,7 +1311,7 @@
    "refreshed_at": "2026-10-28",
    "indexed": false,
    "coverage": "URL ist Google nicht bekannt",
-   "checked_at": "2026-12-25T14:18:30+00:00"
+   "checked_at": "2026-12-27T13:59:02+00:00"
   },
   {
    "id": "23954577",
