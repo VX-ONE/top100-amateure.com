@@ -6,7 +6,7 @@
     "livecams": "0/9 indexiert",
     "nischen": "0/5 indexiert",
     "preise": "0/7 indexiert",
-    "profile": "8/78 indexiert",
+    "profile": "6/78 indexiert",
     "sicherheit": "0/4 indexiert",
     "vergleich": "0/4 indexiert",
     "videos": "0/4 indexiert",
@@ -15,6 +15,6 @@
   "ramp_updated": "2026-11-02",
   "throttle": {
     "active": true,
-    "updated": "2026-12-30"
+    "updated": "2026-12-31"
   }
 }
